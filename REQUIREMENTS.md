@@ -46,4 +46,4 @@
 
 ## How I checked Bob's work
 
-- Write this part last: what you checked in Bob's plan, which changes you said no to, and what the tests said.
+Before any code changed, I had Bob read these requirements and the code and write PLAN.md, and I read its eight steps against my requirements; each step named the test it should fix. Bob then made one change at a time and ran the tests after each one, going from 5 failed and 4 passed to 9 passed, and I kept the tests, assistant/model.py and the customer data in assistant/crm.py unchanged. No test covers a meeting for someone else's account or turning away a request to write code, so I checked those two changes by reading them rather than by a test. I said no to one command, a single step that chained the tests, commit and push together, and Bob redid it as separate commit and push steps; the final run shows 10 passed, including my own Level 2 note test, and GitHub's tests check passed on the latest commit.
